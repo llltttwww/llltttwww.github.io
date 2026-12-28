@@ -69,7 +69,9 @@ h2 { font-size: 31px; font-weight: 700; line-height: 1.28; letter-spacing: -.018
 .filter:hover { color: var(--link); }
 
 /* Publications */
-#works { display: grid; gap: 36px; margin-top: 26px; }
+.credits { display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: 11px; font-size: 14px; color: var(--muted); }
+.credits b { color: var(--ink); }
+#works { display: grid; gap: 36px; margin-top: 22px; }
 .paper {
   display: grid;
   grid-template-columns: 25% minmax(0, 1fr);
@@ -84,7 +86,7 @@ h3 a { color: inherit; }
 .authors, .venue { font-size: 14px; line-height: 1.55; margin-top: 6px; }
 .authors { color: #687079; }
 .authors strong { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
-sup { line-height: 0; vertical-align: .2em; font-size: 85%; }
+.authors sup { color: var(--ink); line-height: 0; vertical-align: .3em; font-size: 85%; font-weight: 600; margin-left: 1px; }
 .venue { color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .actions a, .actions button {
@@ -152,7 +154,8 @@ body:has(dialog[open]) { overflow: hidden; }
   #about h2, .section-title { padding-bottom: 10px; }
   #about p { font-size: 16px; line-height: 1.7; margin-top: 14px; }
   h2 { font-size: 26px; }
-  .filter { font-size: 13px; }
+  .filter, .credits { font-size: 13px; }
+  .credits { column-gap: 14px; }
   #works { gap: 40px; }
   .paper { display: flex; flex-direction: column; align-items: stretch; gap: 18px; }
   .thumb img { width: min(100%, 315px); max-height: 190px; object-fit: contain; margin: auto; }
