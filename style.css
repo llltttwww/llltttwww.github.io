@@ -7,13 +7,13 @@
   --width: 1190px;
   background: #fff;
   color: var(--ink);
-  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   scroll-padding-top: 28px;
 }
 * { box-sizing: border-box; }
 body, h1, h2, h3, p, ul { margin: 0; }
 body { background-color: #fff; }
-[hidden], html[lang="en"] [lang="zh-CN"], html[lang="zh-CN"] [lang="en"] { display: none !important; }
+[hidden] { display: none !important; }
 a { color: var(--link); text-underline-offset: 3px; }
 a:hover { color: #064f77; }
 button, select { font: inherit; color: inherit; cursor: pointer; border: none; background: none; padding: 0; }
@@ -28,10 +28,9 @@ header { border-bottom: 1px solid var(--line); }
 .bar { min-height: 69px; }
 .site-name { font-size: 24px; font-weight: 650; letter-spacing: -.02em; color: var(--ink); }
 nav { gap: 28px; color: var(--muted); font-size: 15px; font-weight: 500; }
-nav a { color: inherit; }
-nav a, nav button { display: inline-flex; align-items: center; min-height: 44px; }
+nav a { color: inherit; display: inline-flex; align-items: center; min-height: 44px; }
 header a, .contact a, h3 a, footer a { text-decoration: none; }
-nav a:hover, nav button:hover, .contact a:hover, h3 a:hover, footer a:hover {
+nav a:hover, .contact a:hover, h3 a:hover, footer a:hover {
   color: var(--link);
   text-decoration: underline;
   text-underline-offset: 4px;

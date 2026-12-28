@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tianwei Luo · Tsinghua University</title>
-<meta name="description" content="Tianwei Luo, undergraduate at Tsinghua University. Research in physical AI, vision-language models and learning agents.">
+<meta name="description" content="Tianwei Luo, a fourth-year computer science undergraduate at Tsinghua University and incoming PhD student researching vision-language models and physical AI.">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="portrait.jpg">
-<link rel="stylesheet" href="style.css?v=3">
-<script src="site.js?v=2" defer></script>
+<link rel="stylesheet" href="style.css?v=4">
+<script src="site.js?v=3" defer></script>
 </head>
 <body id="top">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -26,9 +26,8 @@
   <div class="wrap bar">
     <a class="site-name" href="#top">Tianwei Luo</a>
     <nav aria-label="Main">
-      <a href="#about"><span lang="en">About</span><span lang="zh-CN">关于</span></a>
-      <a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">论文</span></a>
-      <button type="button" id="language" aria-label="切换至中文" hidden>中文</button>
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
     </nav>
   </div>
 </header>
@@ -37,10 +36,9 @@
   <aside class="profile" aria-labelledby="name">
     <img class="portrait" src="portrait.jpg" alt="Tianwei Luo" width="256" height="256">
     <h1 id="name">Tianwei Luo</h1>
-    <p lang="en">Undergraduate student at <br>Tsinghua University</p>
-    <p lang="zh-CN">清华大学本科生</p>
+    <p>Undergraduate student at <br>Tsinghua University</p>
     <ul class="contact">
-      <li><a href="mailto:luotw23@mails.tsinghua.edu.cn"><svg aria-hidden="true"><use href="#mail"/></svg><span lang="en">Email</span><span lang="zh-CN">邮箱</span></a></li>
+      <li><a href="mailto:luotw23@mails.tsinghua.edu.cn"><svg aria-hidden="true"><use href="#mail"/></svg>Email</a></li>
       <li><a href="https://github.com/llltttwww"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></li>
       <li><a href="https://scholar.google.com/citations?user=fRLA_64AAAAJ"><svg aria-hidden="true"><use href="#scholar"/></svg>Google Scholar</a></li>
     </ul>
@@ -48,29 +46,27 @@
 
   <main>
     <section id="about">
-      <h2><span lang="en">About Me</span><span lang="zh-CN">个人简介</span></h2>
-      <p lang="en">I’m an undergraduate at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>. My research interests include vision-language models and physical AI.</p>
-      <p lang="en">I’m interested in how agents learn from interaction. In <a href="#hands">HandsOn</a>, we test how well robots can transfer manipulation skills across different hands and arms. In <a href="#eng">Frontier-Eng</a>, we study how agents use feedback from each attempt to improve engineering designs.</p>
-      <p lang="zh-CN">我目前在<a href="https://www.tsinghua.edu.cn/">清华大学</a>读本科，研究方向包括视觉语言模型和物理智能。</p>
-      <p lang="zh-CN">我关注智能体如何从交互中学习。在 <a href="#hands">HandsOn</a> 中，我们测试机器人换用不同的灵巧手和机械臂后，能否迁移已有的操作技能。在 <a href="#eng">Frontier-Eng</a> 中，我们研究智能体如何根据每次尝试得到的反馈改进工程设计。</p>
+      <h2>About Me</h2>
+      <p>I’m a fourth-year undergraduate in the Department of Computer Science and Technology at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>. As an incoming PhD student, I’ll be advised by Prof. <a href="https://www.stingning.cn/">Ning Ding</a> and Prof. <a href="https://c3i.ee.tsinghua.edu.cn/people/bowen_zhou/">Bowen Zhou</a>.</p>
+      <p>My research focuses on <strong>vision-language models</strong> and <strong>physical AI</strong>. I believe intelligence grows out of what we see, say, and do in everyday life. I want to build AI that learns from those experiences and, in turn, improves the way we live and work.</p>
     </section>
 
     <section id="research" aria-labelledby="publications">
       <div class="section-title">
-        <h2 id="publications"><span lang="en">Publications</span><span lang="zh-CN">论文</span></h2>
+        <h2 id="publications">Publications</h2>
         <label class="filter" hidden>
           <select id="topic" aria-label="Filter publications by topic">
-            <option value="all" data-zh="全部方向">All topics</option>
-            <option value="physical" data-zh="物理智能">Physical AI</option>
-            <option value="agents" data-zh="智能体">Agents</option>
-            <option value="reason" data-zh="模型与推理">Models &amp; reasoning</option>
+            <option value="all">All topics</option>
+            <option value="physical">Physical AI</option>
+            <option value="agents">Agents</option>
+            <option value="reason">Models &amp; reasoning</option>
           </select>
           <svg aria-hidden="true"><use href="#down"/></svg>
         </label>
       </div>
       <p class="credits">
-        <span><b>*</b> <span lang="en">Co-first author / Core contributor</span><span lang="zh-CN">共同一作 / 核心贡献者</span></span>
-        <span><b>†</b> <span lang="en">Tech Lead</span><span lang="zh-CN">技术负责人</span></span>
+        <span><b>*</b> Co-first author / Core contributor</span>
+        <span><b>†</b> Tech Lead</span>
       </p>
       <div id="works">
         <article class="paper" data-kind="physical" id="hands">
@@ -82,13 +78,13 @@
             <p class="authors"><strong>Tianwei Luo</strong><sup title="Co-first author · Tech Lead">*†</sup>, Yiming He<sup title="Co-first author · Tech Lead">*†</sup>, Hongjin Wu<sup title="Co-first author">*</sup>, Ting Pan<sup title="Co-first author">*</sup>, Debin Ren<sup title="Co-first author">*</sup>, Haorui Guo<sup title="Co-first author">*</sup>, et al.</p>
             <p class="venue">International Conference on Learning Representations (ICLR) 2027</p>
             <div class="actions">
-              <a href="https://arxiv.org/pdf/2610.26765"><svg aria-hidden="true"><use href="#file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-              <a href="https://llltttwww.github.io/HandsOn-website/"><svg aria-hidden="true"><use href="#web"/></svg><span lang="en">Project</span><span lang="zh-CN">项目</span></a>
-              <a href="https://github.com/TsinghuaC3I/HandsOn"><svg aria-hidden="true"><use href="#github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
-              <a href="https://huggingface.co/datasets/Cyan666/HandsOn-Datasets"><svg aria-hidden="true"><use href="#data"/></svg><span lang="en">Data</span><span lang="zh-CN">数据</span></a>
-              <button type="button" hidden aria-expanded="false" aria-controls="hands-note"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <a href="https://arxiv.org/pdf/2610.26765"><svg aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <a href="https://llltttwww.github.io/HandsOn-website/"><svg aria-hidden="true"><use href="#web"/></svg>Project</a>
+              <a href="https://github.com/TsinghuaC3I/HandsOn"><svg aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <a href="https://huggingface.co/datasets/Cyan666/HandsOn-Datasets"><svg aria-hidden="true"><use href="#data"/></svg>Data</a>
+              <button type="button" hidden aria-expanded="false" aria-controls="hands-note">Summary<svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-            <p class="note" id="hands-note" hidden><span lang="en">We test how well robots can use different hands and arms to perform 66 manipulation tasks, from stacking boxes to folding a towel.</span><span lang="zh-CN">我们用堆叠盒子、折叠毛巾等 66 个操作任务，测试机器人换用不同机械臂和灵巧手后能否完成任务。</span></p>
+            <p class="note" id="hands-note" hidden>We test how well robots can use different hands and arms to perform 66 manipulation tasks, from stacking boxes to folding a towel.</p>
           </div>
         </article>
 
@@ -101,12 +97,12 @@
             <p class="authors">Dapeng Jiang<sup title="Core contributor">*</sup>, Yizhe Chi<sup title="Core contributor">*</sup>, Kaisen Yang<sup title="Core contributor">*</sup>, <strong>Tianwei Luo</strong><sup title="Core contributor">*</sup>, Boshi Zhang<sup title="Core contributor">*</sup>, Deyao Hong<sup title="Core contributor">*</sup>, et al.</p>
             <p class="venue">Conference on Neural Information Processing Systems (NeurIPS) 2026</p>
             <div class="actions">
-              <a href="https://arxiv.org/pdf/2604.12290"><svg aria-hidden="true"><use href="#file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-              <a href="https://lab.einsia.ai/frontier-eng"><svg aria-hidden="true"><use href="#web"/></svg><span lang="en">Project</span><span lang="zh-CN">项目</span></a>
-              <a href="https://github.com/Einsia/Frontier-Engineering"><svg aria-hidden="true"><use href="#github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
-              <button type="button" hidden aria-expanded="false" aria-controls="eng-note"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <a href="https://arxiv.org/pdf/2604.12290"><svg aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <a href="https://lab.einsia.ai/frontier-eng"><svg aria-hidden="true"><use href="#web"/></svg>Project</a>
+              <a href="https://github.com/Einsia/Frontier-Engineering"><svg aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <button type="button" hidden aria-expanded="false" aria-controls="eng-note">Summary<svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-            <p class="note" id="eng-note" hidden><span lang="en">Starting with a working design, an agent gets a fixed number of attempts to improve it. We measure the best solution it finds across engineering tasks.</span><span lang="zh-CN">从一份可用的设计出发，智能体在有限的尝试次数内反复修改方案。我们用它在不同工程任务中找到的最佳方案衡量优化能力。</span></p>
+            <p class="note" id="eng-note" hidden>Starting with a working design, an agent gets a fixed number of attempts to improve it. We measure the best solution it finds across engineering tasks.</p>
           </div>
         </article>
 
@@ -119,12 +115,12 @@
             <p class="authors">Junlin Yang<sup title="Core contributor · Tech Lead">*†</sup>, Che Jiang<sup title="Core contributor · Tech Lead">*†</sup>, Yu Fu<sup title="Core contributor">*</sup>, <strong>Tianwei Luo</strong><sup title="Core contributor">*</sup>, Can Ren<sup title="Core contributor">*</sup>, Weizhi Wang<sup title="Core contributor">*</sup>, et al.</p>
             <p class="venue">International Conference on Learning Representations (ICLR) 2027</p>
             <div class="actions">
-              <a href="https://arxiv.org/pdf/2607.28568"><svg aria-hidden="true"><use href="#file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-              <a href="https://frontisai.github.io/OpenRSI/frontis-ma1.html"><svg aria-hidden="true"><use href="#web"/></svg><span lang="en">Project</span><span lang="zh-CN">项目</span></a>
-              <a href="https://github.com/FrontisAI/OpenRSI"><svg aria-hidden="true"><use href="#github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
-              <button type="button" hidden aria-expanded="false" aria-controls="ma1-note"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <a href="https://arxiv.org/pdf/2607.28568"><svg aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <a href="https://frontisai.github.io/OpenRSI/frontis-ma1.html"><svg aria-hidden="true"><use href="#web"/></svg>Project</a>
+              <a href="https://github.com/FrontisAI/OpenRSI"><svg aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <button type="button" hidden aria-expanded="false" aria-controls="ma1-note">Summary<svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-            <p class="note" id="ma1-note" hidden><span lang="en">We train a model to run machine learning experiments and study whether it can improve the training process itself.</span><span lang="zh-CN">我们训练模型执行机器学习实验，并研究它能否进一步改进训练过程本身。</span></p>
+            <p class="note" id="ma1-note" hidden>We train a model to run machine learning experiments and study whether it can improve the training process itself.</p>
           </div>
         </article>
 
@@ -137,12 +133,12 @@
             <p class="authors">Che Jiang<sup title="Core contributor · Tech Lead">*†</sup>, Jincheng Zhong<sup title="Core contributor">*</sup>, Yu Fu<sup title="Core contributor">*</sup>, …, <strong>Tianwei Luo</strong><sup title="Core contributor">*</sup>, et al.</p>
             <p class="venue">Survey, 2026</p>
             <div class="actions">
-              <a href="https://raw.githubusercontent.com/FrontisAI/Awesome-Self-Improving-Agents/main/Self_Improving_Agents.pdf"><svg aria-hidden="true"><use href="#file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-              <a href="https://frontisai.github.io/Awesome-Self-Improving-Agents/"><svg aria-hidden="true"><use href="#web"/></svg><span lang="en">Project</span><span lang="zh-CN">项目</span></a>
-              <a href="https://github.com/FrontisAI/Awesome-Self-Improving-Agents"><svg aria-hidden="true"><use href="#github"/></svg><span lang="en">Resources</span><span lang="zh-CN">资料</span></a>
-              <button type="button" hidden aria-expanded="false" aria-controls="self-note"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <a href="https://raw.githubusercontent.com/FrontisAI/Awesome-Self-Improving-Agents/main/Self_Improving_Agents.pdf"><svg aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <a href="https://frontisai.github.io/Awesome-Self-Improving-Agents/"><svg aria-hidden="true"><use href="#web"/></svg>Project</a>
+              <a href="https://github.com/FrontisAI/Awesome-Self-Improving-Agents"><svg aria-hidden="true"><use href="#github"/></svg>Resources</a>
+              <button type="button" hidden aria-expanded="false" aria-controls="self-note">Summary<svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-            <p class="note" id="self-note" hidden><span lang="en">This survey looks at how agents use past interactions to update their memory, learn skills and change how they learn.</span><span lang="zh-CN">这篇综述讨论智能体如何利用过去的交互更新记忆、积累技能，并改进自身的学习方式。</span></p>
+            <p class="note" id="self-note" hidden>This survey looks at how agents use past interactions to update their memory, learn skills and change how they learn.</p>
           </div>
         </article>
 
@@ -155,11 +151,11 @@
             <p class="authors">GLM-V Team · Wenyi Hong<sup title="Tech Lead">†</sup>, Wenmeng Yu<sup title="Tech Lead">†</sup>, Xiaotao Gu<sup title="Tech Lead">†</sup>, …, <strong>Tianwei Luo</strong>, et al.</p>
             <p class="venue">Technical report, 2025</p>
             <div class="actions">
-              <a href="https://arxiv.org/pdf/2507.01006"><svg aria-hidden="true"><use href="#file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-              <a href="https://github.com/zai-org/GLM-V"><svg aria-hidden="true"><use href="#github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
-              <button type="button" hidden aria-expanded="false" aria-controls="glm-note"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <a href="https://arxiv.org/pdf/2507.01006"><svg aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <a href="https://github.com/zai-org/GLM-V"><svg aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <button type="button" hidden aria-expanded="false" aria-controls="glm-note">Summary<svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-            <p class="note" id="glm-note" hidden><span lang="en">We study how reinforcement learning helps vision-language models reason about images, videos and graphical interfaces.</span><span lang="zh-CN">我们研究强化学习如何帮助视觉语言模型理解图像、视频和图形界面并进行推理。</span></p>
+            <p class="note" id="glm-note" hidden>We study how reinforcement learning helps vision-language models reason about images, videos and graphical interfaces.</p>
           </div>
         </article>
 
@@ -172,12 +168,12 @@
             <p class="authors">Jiarui Yuan<sup title="Core contributor">*</sup>, Yuxin Zuo<sup title="Core contributor · Tech Lead">*†</sup>, Xiaoyu Huang<sup title="Core contributor · Tech Lead">*†</sup>, …, <strong>Tianwei Luo</strong>, et al.</p>
             <p class="venue">arXiv preprint, 2026</p>
             <div class="actions">
-              <a href="https://arxiv.org/pdf/2611.01560"><svg aria-hidden="true"><use href="#file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-              <a href="https://uni-robot-agent.com"><svg aria-hidden="true"><use href="#web"/></svg><span lang="en">Project</span><span lang="zh-CN">项目</span></a>
-              <a href="https://github.com/Open-RUA/uni-robot-agent"><svg aria-hidden="true"><use href="#github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
-              <button type="button" hidden aria-expanded="false" aria-controls="agent-note"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <a href="https://arxiv.org/pdf/2611.01560"><svg aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <a href="https://uni-robot-agent.com"><svg aria-hidden="true"><use href="#web"/></svg>Project</a>
+              <a href="https://github.com/Open-RUA/uni-robot-agent"><svg aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <button type="button" hidden aria-expanded="false" aria-controls="agent-note">Summary<svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-            <p class="note" id="agent-note" hidden><span lang="en">We connect open models to a common set of tools for controlling robots in simulation and in the real world.</span><span lang="zh-CN">我们让开放模型通过同一组工具，在仿真和真实环境中控制机器人。</span></p>
+            <p class="note" id="agent-note" hidden>We connect open models to a common set of tools for controlling robots in simulation and in the real world.</p>
           </div>
         </article>
 
@@ -190,10 +186,10 @@
             <p class="authors">Yichi Zhang, Yue Ding, Jingwen Yang, <strong>Tianwei Luo</strong>, Dongbai Li, Ranjie Duan, et al.</p>
             <p class="venue">International Conference on Learning Representations (ICLR) 2026</p>
             <div class="actions">
-              <a href="https://arxiv.org/pdf/2509.24393"><svg aria-hidden="true"><use href="#file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-              <button type="button" hidden aria-expanded="false" aria-controls="safe-note"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <a href="https://arxiv.org/pdf/2509.24393"><svg aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <button type="button" hidden aria-expanded="false" aria-controls="safe-note">Summary<svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-            <p class="note" id="safe-note" hidden><span lang="en">We investigate how a model can correct an unsafe intermediate step before it produces a final response.</span><span lang="zh-CN">我们研究如何在模型给出最终回答前，纠正推理过程中的不安全步骤。</span></p>
+            <p class="note" id="safe-note" hidden>We investigate how a model can correct an unsafe intermediate step before it produces a final response.</p>
           </div>
         </article>
 
@@ -206,12 +202,12 @@
             <p class="authors">Huan-ang Gao<sup title="Co-first author">*</sup>, Zikang Zhang<sup title="Co-first author">*</sup>, <strong>Tianwei Luo</strong>, Kaisen Yang, Xinzhe Juan, et al.</p>
             <p class="venue">International Conference on Learning Representations (ICLR) 2026</p>
             <div class="actions">
-              <a href="https://arxiv.org/pdf/2512.23328"><svg aria-hidden="true"><use href="#file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-              <a href="https://cubebench.c7w.tech/"><svg aria-hidden="true"><use href="#web"/></svg><span lang="en">Project</span><span lang="zh-CN">项目</span></a>
-              <a href="https://github.com/Princeton-AI2-Lab/CubeBench"><svg aria-hidden="true"><use href="#github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
-              <button type="button" hidden aria-expanded="false" aria-controls="cube-note"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <a href="https://arxiv.org/pdf/2512.23328"><svg aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <a href="https://cubebench.c7w.tech/"><svg aria-hidden="true"><use href="#web"/></svg>Project</a>
+              <a href="https://github.com/Princeton-AI2-Lab/CubeBench"><svg aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <button type="button" hidden aria-expanded="false" aria-controls="cube-note">Summary<svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-            <p class="note" id="cube-note" hidden><span lang="en">A Rubik’s Cube lets us test what an agent remembers about hidden faces as it turns the cube and observes the results of its actions.</span><span lang="zh-CN">我们用魔方测试智能体在观察角度受限时，能否通过连续操作跟踪看不见的面的状态。</span></p>
+            <p class="note" id="cube-note" hidden>A Rubik’s Cube lets us test what an agent remembers about hidden faces as it turns the cube and observes the results of its actions.</p>
           </div>
         </article>
 
@@ -224,12 +220,12 @@
             <p class="authors">Kaisen Yang<sup title="Core contributor · Tech Lead">*†</sup>, Qingle Liu<sup title="Core contributor · Tech Lead">*†</sup>, Kejin Wang<sup title="Core contributor">*</sup>, …, <strong>Tianwei Luo</strong>, et al.</p>
             <p class="venue">AAAI Workshop, 2026</p>
             <div class="actions">
-              <a href="https://arxiv.org/pdf/2610.12341"><svg aria-hidden="true"><use href="#file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-              <a href="https://aaarena.net"><svg aria-hidden="true"><use href="#web"/></svg><span lang="en">Project</span><span lang="zh-CN">项目</span></a>
-              <a href="https://github.com/THU-CST-SAST/AAArena"><svg aria-hidden="true"><use href="#github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a>
-              <button type="button" hidden aria-expanded="false" aria-controls="game-note"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <a href="https://arxiv.org/pdf/2610.12341"><svg aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <a href="https://aaarena.net"><svg aria-hidden="true"><use href="#web"/></svg>Project</a>
+              <a href="https://github.com/THU-CST-SAST/AAArena"><svg aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <button type="button" hidden aria-expanded="false" aria-controls="game-note">Summary<svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-            <p class="note" id="game-note" hidden><span lang="en">We use twelve competitive games to see how agents revise their strategies from match feedback over many rounds.</span><span lang="zh-CN">我们通过 12 款对抗游戏，观察智能体在多轮比赛中如何根据反馈调整策略。</span></p>
+            <p class="note" id="game-note" hidden>We use twelve competitive games to see how agents revise their strategies from match feedback over many rounds.</p>
           </div>
         </article>
 
@@ -242,27 +238,27 @@
             <p class="authors">Deyao Hong<sup title="Co-first author · Tech Lead">*†</sup>, Yixuan Shi<sup title="Co-first author">*</sup>, Yuchun Chen<sup title="Co-first author">*</sup>, …, <strong>Tianwei Luo</strong>, et al.</p>
             <p class="venue">arXiv preprint, 2026</p>
             <div class="actions">
-              <a href="https://arxiv.org/pdf/2612.33947"><svg aria-hidden="true"><use href="#file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a>
-              <a href="https://lab.einsia.ai/programbench-pro"><svg aria-hidden="true"><use href="#web"/></svg><span lang="en">Project</span><span lang="zh-CN">项目</span></a>
-              <button type="button" hidden aria-expanded="false" aria-controls="gui-note"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <a href="https://arxiv.org/pdf/2612.33947"><svg aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <a href="https://lab.einsia.ai/programbench-pro"><svg aria-hidden="true"><use href="#web"/></svg>Project</a>
+              <button type="button" hidden aria-expanded="false" aria-controls="gui-note">Summary<svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-            <p class="note" id="gui-note" hidden><span lang="en">We ask coding agents to recreate applications by exploring how they work, without access to the original source code.</span><span lang="zh-CN">我们让编程智能体通过操作图形界面了解应用功能，在看不到源码的条件下重建应用。</span></p>
+            <p class="note" id="gui-note" hidden>We ask coding agents to recreate applications by exploring how they work, without access to the original source code.</p>
           </div>
         </article>
       </div>
-      <p class="endnote"><span lang="en">Author lists are abbreviated.</span><span lang="zh-CN">作者列表已简写。</span></p>
+      <p class="endnote">Author lists are abbreviated.</p>
     </section>
   </main>
 </div>
 
-<footer class="wrap"><span>© Tianwei Luo</span><a href="#top"><span lang="en">Back to top</span><span lang="zh-CN">回到顶部</span> ↑</a></footer>
+<footer class="wrap"><span>© Tianwei Luo</span><a href="#top">Back to top ↑</a></footer>
 <dialog id="viewer" aria-labelledby="caption">
   <div class="viewerbar">
     <h3 id="caption"></h3>
     <button type="button" id="dismiss" aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
   </div>
   <img id="enlarged" alt="">
-  <a id="source"><span lang="en">Open in paper</span><span lang="zh-CN">在论文中查看</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+  <a id="source">Open in paper<svg aria-hidden="true"><use href="#external"/></svg></a>
 </dialog>
 </body>
 </html>
