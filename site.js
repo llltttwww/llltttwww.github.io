@@ -3,23 +3,46 @@ const papers = document.querySelectorAll('.paper');
 const viewer = document.getElementById('viewer');
 const dismiss = document.getElementById('dismiss');
 
+const paperToggle = document.getElementById('toggle-papers');
+const previewSize = 4;
+let expanded = false;
+
 function filterPapers() {
-  for (const paper of papers) {
-    paper.hidden = topic.value !== 'all' && paper.dataset.kind !== topic.value;
-  }
+  const filtered = topic.value !== 'all';
+  papers.forEach((paper, index) => {
+    paper.hidden = filtered ? paper.dataset.kind !== topic.value : !expanded && index >= previewSize;
+  });
+  paperToggle.hidden = filtered || papers.length <= previewSize;
+  paperToggle.setAttribute('aria-expanded', String(expanded));
+  paperToggle.querySelector('span').textContent = expanded
+    ? 'Show fewer publications'
+    : `Show all ${papers.length} publications`;
 }
+
+paperToggle.onclick = () => {
+  expanded = !expanded;
+  filterPapers();
+  if (expanded) {
+    // Keep keyboard navigation at the first newly visible paper.
+    papers[previewSize].querySelector('h3 a').focus({preventScroll: true});
+    papers[previewSize].scrollIntoView({block: 'nearest'});
+  } else {
+    paperToggle.scrollIntoView({block: 'nearest'});
+  }
+};
 
 topic.closest('label').hidden = false;
 topic.onchange = filterPapers;
 filterPapers();
 
-// Keep direct links to papers accessible when a topic filter is active.
+// A direct link must also work for a paper outside the initial selection.
 function revealPaper(hash) {
   const target = document.getElementById(hash.slice(1));
-  if (target?.matches('.paper[hidden]')) {
-    topic.value = 'all';
-    filterPapers();
-  }
+  if (!target?.matches('.paper[hidden]')) return;
+  topic.value = 'all';
+  expanded = Array.from(papers).indexOf(target) >= previewSize;
+  filterPapers();
+  target.scrollIntoView({block: 'start'});
 }
 window.addEventListener('hashchange', () => revealPaper(location.hash));
 revealPaper(location.hash);

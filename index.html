@@ -7,8 +7,8 @@
 <meta name="description" content="Tianwei Luo, a fourth-year computer science undergraduate at Tsinghua University and incoming PhD student researching vision-language models and physical AI.">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="portrait.jpg">
-<link rel="stylesheet" href="style.css?v=4">
-<script src="site.js?v=4" defer></script>
+<link rel="stylesheet" href="style.css?v=5">
+<script src="site.js?v=5" defer></script>
 </head>
 <body id="top">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -27,7 +27,8 @@
     <a class="site-name" href="#top">Tianwei Luo</a>
     <nav aria-label="Main">
       <a href="#about">About</a>
-      <a href="#publications">Publications</a>
+      <a href="#publications"><span>Selected&nbsp;</span>Publications</a>
+      <a href="#awards"><span>Honours and&nbsp;</span>Awards</a>
     </nav>
   </div>
 </header>
@@ -53,7 +54,7 @@
 
     <section id="research" aria-labelledby="publications">
       <div class="section-title">
-        <h2 id="publications">Publications</h2>
+        <h2 id="publications">Selected Publications</h2>
         <label class="filter" hidden>
           <select id="topic" aria-label="Filter publications by topic">
             <option value="all">All topics</option>
@@ -246,7 +247,14 @@
           </div>
         </article>
       </div>
+      <button id="toggle-papers" type="button" aria-controls="works" aria-expanded="false" hidden>
+        <span>Show all publications</span><svg aria-hidden="true"><use href="#down"/></svg>
+      </button>
       <p class="endnote">Author lists are abbreviated.</p>
+    </section>
+
+    <section id="awards" aria-labelledby="awards-title">
+      <h2 id="awards-title">Honours and Awards</h2>
     </section>
   </main>
 </div>

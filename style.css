@@ -59,11 +59,13 @@ h1 { margin: 16px 0 6px; line-height: 1.35; font-size: 22px; font-weight: 700; }
 .contact a { color: inherit; display: inline-flex; min-height: 34px; align-items: center; gap: 10px; font-size: 16px; }
 .contact svg { width: 17px; height: 17px; }
 h2 { font-size: 31px; font-weight: 700; line-height: 1.28; letter-spacing: -.018em; }
-#about h2, .section-title { padding-bottom: 13px; border-bottom: 1px solid var(--line); }
+#about h2, #awards h2, .section-title { padding-bottom: 13px; border-bottom: 1px solid var(--line); }
 #about p { font-size: 18px; line-height: 1.78; margin-top: 17px; text-wrap: pretty; }
-#research { margin-top: 44px; }
+#research, #awards { margin-top: 44px; }
+#awards { min-height: 130px; }
+.section-title { flex-wrap: wrap; gap: 2px 12px; }
 .filter { position: relative; color: var(--muted); font-size: 14px; }
-.filter select { appearance: none; text-align: right; text-align-last: right; padding: 9px 21px 9px 4px; }
+.filter select { field-sizing: content; appearance: none; text-align: right; text-align-last: right; padding: 9px 21px 9px 4px; }
 .filter svg { position: absolute; right: 0; top: 50%; width: 16px; height: 16px; transform: translateY(-50%); pointer-events: none; }
 .filter:hover { color: var(--link); }
 
@@ -110,7 +112,21 @@ h3 a { color: inherit; }
 }
 .actions button[aria-expanded="true"] svg { transform: rotate(180deg); }
 .note { margin-top: 12px; font-size: 15px; line-height: 1.65; }
-.endnote { margin-top: 32px; font-size: 13px; color: var(--muted); }
+#toggle-papers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  margin: 26px auto 0;
+  padding: 4px 12px;
+  color: var(--link);
+  font-size: 15px;
+  font-weight: 500;
+}
+#toggle-papers:hover { text-decoration: underline; text-underline-offset: 4px; }
+#toggle-papers[aria-expanded="true"] svg { transform: rotate(180deg); }
+.endnote { margin-top: 20px; font-size: 13px; color: var(--muted); }
 footer { font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); padding: 22px 0 36px; }
 footer a { color: inherit; }
 
@@ -144,13 +160,14 @@ body:has(dialog[open]) { overflow: hidden; }
   .contact { display: flex; flex-wrap: wrap; gap: 0 18px; justify-content: center; margin-top: 6px; }
   .contact a { gap: 6px; min-height: 40px; }
   .contact svg { width: 16px; height: 16px; }
-  #research { margin-top: 36px; }
+  #research, #awards { margin-top: 36px; }
 }
 @media (max-width: 620px) {
   .site-name { font-size: 19px; }
+  nav a span { display: none; }
   .bar { min-height: 60px; }
   nav { gap: 15px; font-size: 14px; }
-  #about h2, .section-title { padding-bottom: 10px; }
+  #about h2, #awards h2, .section-title { padding-bottom: 10px; }
   #about p { font-size: 16px; line-height: 1.7; margin-top: 14px; }
   h2 { font-size: 26px; }
   .filter, .credits { font-size: 13px; }
@@ -161,6 +178,11 @@ body:has(dialog[open]) { overflow: hidden; }
   .actions { gap: 7px; }
   .actions a, .actions button { padding-inline: 9px; min-height: 36px; }
   #viewer { padding: 14px; }
+}
+@media (max-width: 480px) {
+  #publications { font-size: 23px; }
+  .section-title { padding-bottom: 6px; }
+  .filter select { text-align: left; text-align-last: left; padding-left: 0; }
 }
 @media (max-width: 410px) {
   .site-name { font-size: 18px; }
@@ -173,7 +195,5 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 360px) {
   .contact a { font-size: 13px; gap: 4px; }
-  nav { gap: 10px; }
-  .section-title { flex-wrap: wrap; }
-  .filter select { max-width: 40vw; }
+  nav { font-size: 12px; gap: 8px; }
 }
