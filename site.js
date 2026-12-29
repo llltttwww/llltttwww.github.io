@@ -79,12 +79,55 @@ viewer.onclick = event => {
   }
 };
 
+// The private report links here because only this origin can set its own preference.
+const exclusionKey = 'tw.home.exclude';
+function excludeThisBrowser() {
+  const banner = document.createElement('aside');
+  banner.className = 'wrap';
+  banner.style.cssText = 'padding:12px 0;border-bottom:1px solid var(--line);text-align:center';
+  const note = document.createElement('span');
+  note.setAttribute('role', 'status');
+  banner.append(note);
+  const action = (label, run) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.style.cssText = 'margin-left:14px;color:var(--link);text-decoration:underline';
+    button.textContent = label;
+    button.onclick = run;
+    banner.append(button);
+    return button;
+  };
+  try {
+    localStorage.setItem(exclusionKey, '1');
+    if (localStorage.getItem(exclusionKey) !== '1') throw new Error();
+    note.textContent = 'Visits from this browser are now excluded.';
+    const undo = action('Count future visits', () => {
+      try {
+        localStorage.removeItem(exclusionKey);
+        note.textContent = 'Exclusion removed. Your browser privacy settings still apply.';
+        undo.remove();
+      } catch {
+        note.textContent = 'Could not change this preference. Check your browser storage settings.';
+      }
+    });
+  } catch {
+    note.textContent = 'Storage is blocked. This visit was skipped, but the preference could not be saved.';
+  }
+  action('Dismiss', () => banner.remove());
+  document.body.prepend(banner);
+  history.replaceState(null, '', location.pathname);
+}
+
 // Only count visible loads of the production homepage, never hash changes or previews.
 function recordVisit() {
   if (location.origin !== 'https://llltttwww.github.io' ||
       !['/', '/index.html'].includes(location.pathname) ||
-      window.top !== window || navigator.webdriver ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+      window.top !== window) return;
+  if (location.hash === '#exclude-me') {
+    excludeThisBrowser();
+    return;
+  }
+  if (navigator.webdriver || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
   if (document.visibilityState !== 'visible') {
     document.addEventListener('visibilitychange', recordVisit, {once: true});
     return;
@@ -93,6 +136,7 @@ function recordVisit() {
   // No cookies or fingerprinting. If storage is blocked, count a page view only.
   let visitor = 'na';
   try {
+    if (localStorage.getItem(exclusionKey) === '1') return;
     const key = 'tw.home.visitor';
     const saved = JSON.parse(localStorage.getItem(key) || 'null');
     const now = Date.now();
@@ -105,8 +149,17 @@ function recordVisit() {
     }
   } catch {}
 
+  // Drop the full URL here, before anything leaves the browser.
+  let source = '';
+  try {
+    const ref = new URL(document.referrer);
+    const host = ref.hostname.toLowerCase().replace(/^www\./, '').replace(/\.$/, '');
+    if (['https:', 'http:'].includes(ref.protocol) && host.length <= 253 &&
+        /^(?:[a-z0-9-]+\.)+[a-z]{2,63}$/.test(host) &&
+        !/\.(?:local|internal|lan|localhost|home|test|invalid)$/.test(host)) source = host;
+  } catch {}
   fetch('https://tianwei-home-traffic-64.marvelousanvil32.chatgpt.site/api/visit', {
-    method: 'POST', body: visitor, keepalive: true, credentials: 'omit',
+    method: 'POST', body: visitor + '\n' + source, keepalive: true, credentials: 'omit',
     referrerPolicy: 'no-referrer', redirect: 'error'
   }).catch(() => {});
 }
